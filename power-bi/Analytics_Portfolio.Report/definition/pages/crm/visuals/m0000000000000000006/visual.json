@@ -1,0 +1,92 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "m0000000000000000006",
+  "position": {
+    "x": 20,
+    "y": 340,
+    "width": 610,
+    "height": 350,
+    "z": 6,
+    "tabOrder": 6
+  },
+  "visual": {
+    "visualType": "columnChart",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CRM"
+                    }
+                  },
+                  "Property": "Team"
+                }
+              },
+              "queryRef": "CRM.Team",
+              "nativeQueryRef": "Team"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CRM"
+                    }
+                  },
+                  "Property": "Unique Leads"
+                }
+              },
+              "queryRef": "CRM.Unique Leads",
+              "nativeQueryRef": "Unique Leads"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CRM"
+                    }
+                  },
+                  "Property": "Report Ready"
+                }
+              },
+              "queryRef": "CRM.Report Ready",
+              "nativeQueryRef": "Report Ready"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Reporting readiness by team'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

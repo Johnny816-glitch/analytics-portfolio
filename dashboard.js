@@ -76,3 +76,4 @@ function route(){const key=window.location.hash.slice(1);openProject(Object.hasO
 buttons.forEach(b=>b.addEventListener("click",()=>{window.location.hash=b.dataset.page}));
 window.addEventListener("hashchange",route);
 route();
+

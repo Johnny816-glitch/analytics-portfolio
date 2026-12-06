@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "m0000000000000000002",
+  "position": {
+    "x": 20,
+    "y": 205,
+    "width": 296,
+    "height": 115,
+    "z": 2,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CRM"
+                    }
+                  },
+                  "Property": "Raw Rows"
+                }
+              },
+              "queryRef": "CRM.Raw Rows",
+              "nativeQueryRef": "Raw Rows"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

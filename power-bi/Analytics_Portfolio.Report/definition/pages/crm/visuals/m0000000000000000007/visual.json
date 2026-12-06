@@ -1,0 +1,92 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "m0000000000000000007",
+  "position": {
+    "x": 650,
+    "y": 340,
+    "width": 610,
+    "height": 350,
+    "z": 7,
+    "tabOrder": 7
+  },
+  "visual": {
+    "visualType": "columnChart",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CRM"
+                    }
+                  },
+                  "Property": "Team"
+                }
+              },
+              "queryRef": "CRM.Team",
+              "nativeQueryRef": "Team"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CRM"
+                    }
+                  },
+                  "Property": "Invalid Stage"
+                }
+              },
+              "queryRef": "CRM.Invalid Stage",
+              "nativeQueryRef": "Invalid Stage"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CRM"
+                    }
+                  },
+                  "Property": "Invalid Email"
+                }
+              },
+              "queryRef": "CRM.Invalid Email",
+              "nativeQueryRef": "Invalid Email"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Field issues by team'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

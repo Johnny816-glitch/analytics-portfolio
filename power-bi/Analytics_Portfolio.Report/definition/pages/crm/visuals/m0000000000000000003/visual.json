@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "m0000000000000000003",
+  "position": {
+    "x": 335,
+    "y": 205,
+    "width": 296,
+    "height": 115,
+    "z": 3,
+    "tabOrder": 3
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "CRM"
+                    }
+                  },
+                  "Property": "Duplicates Removed"
+                }
+              },
+              "queryRef": "CRM.Duplicates Removed",
+              "nativeQueryRef": "Duplicates Removed"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

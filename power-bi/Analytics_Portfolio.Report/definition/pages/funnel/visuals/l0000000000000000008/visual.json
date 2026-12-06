@@ -1,0 +1,92 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "l0000000000000000008",
+  "position": {
+    "x": 650,
+    "y": 340,
+    "width": 610,
+    "height": 350,
+    "z": 8,
+    "tabOrder": 8
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Funnel"
+                    }
+                  },
+                  "Property": "Signup Month"
+                }
+              },
+              "queryRef": "Funnel.Signup Month",
+              "nativeQueryRef": "Signup Month"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Funnel"
+                    }
+                  },
+                  "Property": "Month 1 Retention"
+                }
+              },
+              "queryRef": "Funnel.Month 1 Retention",
+              "nativeQueryRef": "Month 1 Retention"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Funnel"
+                    }
+                  },
+                  "Property": "Month 2 Retention"
+                }
+              },
+              "queryRef": "Funnel.Month 2 Retention",
+              "nativeQueryRef": "Month 2 Retention"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Paid retention by signup month'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

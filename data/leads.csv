@@ -1,0 +1,641 @@
+lead_id,signup_date,channel
+1,2025-01-01,Organic
+2,2025-01-02,Paid Search
+3,2025-01-03,Referral
+4,2025-01-04,Organic
+5,2025-01-05,Paid Search
+6,2025-01-06,Referral
+7,2025-01-07,Organic
+8,2025-01-08,Paid Search
+9,2025-01-09,Referral
+10,2025-01-10,Organic
+11,2025-01-01,Paid Search
+12,2025-01-02,Referral
+13,2025-01-03,Organic
+14,2025-01-04,Paid Search
+15,2025-01-05,Referral
+16,2025-01-06,Organic
+17,2025-01-07,Paid Search
+18,2025-01-08,Referral
+19,2025-01-09,Organic
+20,2025-01-10,Paid Search
+21,2025-01-01,Referral
+22,2025-01-02,Organic
+23,2025-01-03,Paid Search
+24,2025-01-04,Referral
+25,2025-01-05,Organic
+26,2025-01-06,Paid Search
+27,2025-01-07,Referral
+28,2025-01-08,Organic
+29,2025-01-09,Paid Search
+30,2025-01-10,Referral
+31,2025-01-01,Organic
+32,2025-01-02,Paid Search
+33,2025-01-03,Referral
+34,2025-01-04,Organic
+35,2025-01-05,Paid Search
+36,2025-01-06,Referral
+37,2025-01-07,Organic
+38,2025-01-08,Paid Search
+39,2025-01-09,Referral
+40,2025-01-10,Organic
+41,2025-01-01,Paid Search
+42,2025-01-02,Referral
+43,2025-01-03,Organic
+44,2025-01-04,Paid Search
+45,2025-01-05,Referral
+46,2025-01-06,Organic
+47,2025-01-07,Paid Search
+48,2025-01-08,Referral
+49,2025-01-09,Organic
+50,2025-01-10,Paid Search
+51,2025-01-01,Referral
+52,2025-01-02,Organic
+53,2025-01-03,Paid Search
+54,2025-01-04,Referral
+55,2025-01-05,Organic
+56,2025-01-06,Paid Search
+57,2025-01-07,Referral
+58,2025-01-08,Organic
+59,2025-01-09,Paid Search
+60,2025-01-10,Referral
+61,2025-01-01,Organic
+62,2025-01-02,Paid Search
+63,2025-01-03,Referral
+64,2025-01-04,Organic
+65,2025-01-05,Paid Search
+66,2025-01-06,Referral
+67,2025-01-07,Organic
+68,2025-01-08,Paid Search
+69,2025-01-09,Referral
+70,2025-01-10,Organic
+71,2025-01-01,Paid Search
+72,2025-01-02,Referral
+73,2025-01-03,Organic
+74,2025-01-04,Paid Search
+75,2025-01-05,Referral
+76,2025-01-06,Organic
+77,2025-01-07,Paid Search
+78,2025-01-08,Referral
+79,2025-01-09,Organic
+80,2025-01-10,Paid Search
+81,2025-02-01,Organic
+82,2025-02-02,Paid Search
+83,2025-02-03,Referral
+84,2025-02-04,Organic
+85,2025-02-05,Paid Search
+86,2025-02-06,Referral
+87,2025-02-07,Organic
+88,2025-02-08,Paid Search
+89,2025-02-09,Referral
+90,2025-02-10,Organic
+91,2025-02-01,Paid Search
+92,2025-02-02,Referral
+93,2025-02-03,Organic
+94,2025-02-04,Paid Search
+95,2025-02-05,Referral
+96,2025-02-06,Organic
+97,2025-02-07,Paid Search
+98,2025-02-08,Referral
+99,2025-02-09,Organic
+100,2025-02-10,Paid Search
+101,2025-02-01,Referral
+102,2025-02-02,Organic
+103,2025-02-03,Paid Search
+104,2025-02-04,Referral
+105,2025-02-05,Organic
+106,2025-02-06,Paid Search
+107,2025-02-07,Referral
+108,2025-02-08,Organic
+109,2025-02-09,Paid Search
+110,2025-02-10,Referral
+111,2025-02-01,Organic
+112,2025-02-02,Paid Search
+113,2025-02-03,Referral
+114,2025-02-04,Organic
+115,2025-02-05,Paid Search
+116,2025-02-06,Referral
+117,2025-02-07,Organic
+118,2025-02-08,Paid Search
+119,2025-02-09,Referral
+120,2025-02-10,Organic
+121,2025-02-01,Paid Search
+122,2025-02-02,Referral
+123,2025-02-03,Organic
+124,2025-02-04,Paid Search
+125,2025-02-05,Referral
+126,2025-02-06,Organic
+127,2025-02-07,Paid Search
+128,2025-02-08,Referral
+129,2025-02-09,Organic
+130,2025-02-10,Paid Search
+131,2025-02-01,Referral
+132,2025-02-02,Organic
+133,2025-02-03,Paid Search
+134,2025-02-04,Referral
+135,2025-02-05,Organic
+136,2025-02-06,Paid Search
+137,2025-02-07,Referral
+138,2025-02-08,Organic
+139,2025-02-09,Paid Search
+140,2025-02-10,Referral
+141,2025-02-01,Organic
+142,2025-02-02,Paid Search
+143,2025-02-03,Referral
+144,2025-02-04,Organic
+145,2025-02-05,Paid Search
+146,2025-02-06,Referral
+147,2025-02-07,Organic
+148,2025-02-08,Paid Search
+149,2025-02-09,Referral
+150,2025-02-10,Organic
+151,2025-02-01,Paid Search
+152,2025-02-02,Referral
+153,2025-02-03,Organic
+154,2025-02-04,Paid Search
+155,2025-02-05,Referral
+156,2025-02-06,Organic
+157,2025-02-07,Paid Search
+158,2025-02-08,Referral
+159,2025-02-09,Organic
+160,2025-02-10,Paid Search
+161,2025-03-01,Organic
+162,2025-03-02,Paid Search
+163,2025-03-03,Referral
+164,2025-03-04,Organic
+165,2025-03-05,Paid Search
+166,2025-03-06,Referral
+167,2025-03-07,Organic
+168,2025-03-08,Paid Search
+169,2025-03-09,Referral
+170,2025-03-10,Organic
+171,2025-03-01,Paid Search
+172,2025-03-02,Referral
+173,2025-03-03,Organic
+174,2025-03-04,Paid Search
+175,2025-03-05,Referral
+176,2025-03-06,Organic
+177,2025-03-07,Paid Search
+178,2025-03-08,Referral
+179,2025-03-09,Organic
+180,2025-03-10,Paid Search
+181,2025-03-01,Referral
+182,2025-03-02,Organic
+183,2025-03-03,Paid Search
+184,2025-03-04,Referral
+185,2025-03-05,Organic
+186,2025-03-06,Paid Search
+187,2025-03-07,Referral
+188,2025-03-08,Organic
+189,2025-03-09,Paid Search
+190,2025-03-10,Referral
+191,2025-03-01,Organic
+192,2025-03-02,Paid Search
+193,2025-03-03,Referral
+194,2025-03-04,Organic
+195,2025-03-05,Paid Search
+196,2025-03-06,Referral
+197,2025-03-07,Organic
+198,2025-03-08,Paid Search
+199,2025-03-09,Referral
+200,2025-03-10,Organic
+201,2025-03-01,Paid Search
+202,2025-03-02,Referral
+203,2025-03-03,Organic
+204,2025-03-04,Paid Search
+205,2025-03-05,Referral
+206,2025-03-06,Organic
+207,2025-03-07,Paid Search
+208,2025-03-08,Referral
+209,2025-03-09,Organic
+210,2025-03-10,Paid Search
+211,2025-03-01,Referral
+212,2025-03-02,Organic
+213,2025-03-03,Paid Search
+214,2025-03-04,Referral
+215,2025-03-05,Organic
+216,2025-03-06,Paid Search
+217,2025-03-07,Referral
+218,2025-03-08,Organic
+219,2025-03-09,Paid Search
+220,2025-03-10,Referral
+221,2025-03-01,Organic
+222,2025-03-02,Paid Search
+223,2025-03-03,Referral
+224,2025-03-04,Organic
+225,2025-03-05,Paid Search
+226,2025-03-06,Referral
+227,2025-03-07,Organic
+228,2025-03-08,Paid Search
+229,2025-03-09,Referral
+230,2025-03-10,Organic
+231,2025-03-01,Paid Search
+232,2025-03-02,Referral
+233,2025-03-03,Organic
+234,2025-03-04,Paid Search
+235,2025-03-05,Referral
+236,2025-03-06,Organic
+237,2025-03-07,Paid Search
+238,2025-03-08,Referral
+239,2025-03-09,Organic
+240,2025-03-10,Paid Search
+241,2025-04-01,Organic
+242,2025-04-02,Paid Search
+243,2025-04-03,Referral
+244,2025-04-04,Organic
+245,2025-04-05,Paid Search
+246,2025-04-06,Referral
+247,2025-04-07,Organic
+248,2025-04-08,Paid Search
+249,2025-04-09,Referral
+250,2025-04-10,Organic
+251,2025-04-01,Paid Search
+252,2025-04-02,Referral
+253,2025-04-03,Organic
+254,2025-04-04,Paid Search
+255,2025-04-05,Referral
+256,2025-04-06,Organic
+257,2025-04-07,Paid Search
+258,2025-04-08,Referral
+259,2025-04-09,Organic
+260,2025-04-10,Paid Search
+261,2025-04-01,Referral
+262,2025-04-02,Organic
+263,2025-04-03,Paid Search
+264,2025-04-04,Referral
+265,2025-04-05,Organic
+266,2025-04-06,Paid Search
+267,2025-04-07,Referral
+268,2025-04-08,Organic
+269,2025-04-09,Paid Search
+270,2025-04-10,Referral
+271,2025-04-01,Organic
+272,2025-04-02,Paid Search
+273,2025-04-03,Referral
+274,2025-04-04,Organic
+275,2025-04-05,Paid Search
+276,2025-04-06,Referral
+277,2025-04-07,Organic
+278,2025-04-08,Paid Search
+279,2025-04-09,Referral
+280,2025-04-10,Organic
+281,2025-04-01,Paid Search
+282,2025-04-02,Referral
+283,2025-04-03,Organic
+284,2025-04-04,Paid Search
+285,2025-04-05,Referral
+286,2025-04-06,Organic
+287,2025-04-07,Paid Search
+288,2025-04-08,Referral
+289,2025-04-09,Organic
+290,2025-04-10,Paid Search
+291,2025-04-01,Referral
+292,2025-04-02,Organic
+293,2025-04-03,Paid Search
+294,2025-04-04,Referral
+295,2025-04-05,Organic
+296,2025-04-06,Paid Search
+297,2025-04-07,Referral
+298,2025-04-08,Organic
+299,2025-04-09,Paid Search
+300,2025-04-10,Referral
+301,2025-04-01,Organic
+302,2025-04-02,Paid Search
+303,2025-04-03,Referral
+304,2025-04-04,Organic
+305,2025-04-05,Paid Search
+306,2025-04-06,Referral
+307,2025-04-07,Organic
+308,2025-04-08,Paid Search
+309,2025-04-09,Referral
+310,2025-04-10,Organic
+311,2025-04-01,Paid Search
+312,2025-04-02,Referral
+313,2025-04-03,Organic
+314,2025-04-04,Paid Search
+315,2025-04-05,Referral
+316,2025-04-06,Organic
+317,2025-04-07,Paid Search
+318,2025-04-08,Referral
+319,2025-04-09,Organic
+320,2025-04-10,Paid Search
+321,2025-05-01,Organic
+322,2025-05-02,Paid Search
+323,2025-05-03,Referral
+324,2025-05-04,Organic
+325,2025-05-05,Paid Search
+326,2025-05-06,Referral
+327,2025-05-07,Organic
+328,2025-05-08,Paid Search
+329,2025-05-09,Referral
+330,2025-05-10,Organic
+331,2025-05-01,Paid Search
+332,2025-05-02,Referral
+333,2025-05-03,Organic
+334,2025-05-04,Paid Search
+335,2025-05-05,Referral
+336,2025-05-06,Organic
+337,2025-05-07,Paid Search
+338,2025-05-08,Referral
+339,2025-05-09,Organic
+340,2025-05-10,Paid Search
+341,2025-05-01,Referral
+342,2025-05-02,Organic
+343,2025-05-03,Paid Search
+344,2025-05-04,Referral
+345,2025-05-05,Organic
+346,2025-05-06,Paid Search
+347,2025-05-07,Referral
+348,2025-05-08,Organic
+349,2025-05-09,Paid Search
+350,2025-05-10,Referral
+351,2025-05-01,Organic
+352,2025-05-02,Paid Search
+353,2025-05-03,Referral
+354,2025-05-04,Organic
+355,2025-05-05,Paid Search
+356,2025-05-06,Referral
+357,2025-05-07,Organic
+358,2025-05-08,Paid Search
+359,2025-05-09,Referral
+360,2025-05-10,Organic
+361,2025-05-01,Paid Search
+362,2025-05-02,Referral
+363,2025-05-03,Organic
+364,2025-05-04,Paid Search
+365,2025-05-05,Referral
+366,2025-05-06,Organic
+367,2025-05-07,Paid Search
+368,2025-05-08,Referral
+369,2025-05-09,Organic
+370,2025-05-10,Paid Search
+371,2025-05-01,Referral
+372,2025-05-02,Organic
+373,2025-05-03,Paid Search
+374,2025-05-04,Referral
+375,2025-05-05,Organic
+376,2025-05-06,Paid Search
+377,2025-05-07,Referral
+378,2025-05-08,Organic
+379,2025-05-09,Paid Search
+380,2025-05-10,Referral
+381,2025-05-01,Organic
+382,2025-05-02,Paid Search
+383,2025-05-03,Referral
+384,2025-05-04,Organic
+385,2025-05-05,Paid Search
+386,2025-05-06,Referral
+387,2025-05-07,Organic
+388,2025-05-08,Paid Search
+389,2025-05-09,Referral
+390,2025-05-10,Organic
+391,2025-05-01,Paid Search
+392,2025-05-02,Referral
+393,2025-05-03,Organic
+394,2025-05-04,Paid Search
+395,2025-05-05,Referral
+396,2025-05-06,Organic
+397,2025-05-07,Paid Search
+398,2025-05-08,Referral
+399,2025-05-09,Organic
+400,2025-05-10,Paid Search
+401,2025-06-01,Organic
+402,2025-06-02,Paid Search
+403,2025-06-03,Referral
+404,2025-06-04,Organic
+405,2025-06-05,Paid Search
+406,2025-06-06,Referral
+407,2025-06-07,Organic
+408,2025-06-08,Paid Search
+409,2025-06-09,Referral
+410,2025-06-10,Organic
+411,2025-06-01,Paid Search
+412,2025-06-02,Referral
+413,2025-06-03,Organic
+414,2025-06-04,Paid Search
+415,2025-06-05,Referral
+416,2025-06-06,Organic
+417,2025-06-07,Paid Search
+418,2025-06-08,Referral
+419,2025-06-09,Organic
+420,2025-06-10,Paid Search
+421,2025-06-01,Referral
+422,2025-06-02,Organic
+423,2025-06-03,Paid Search
+424,2025-06-04,Referral
+425,2025-06-05,Organic
+426,2025-06-06,Paid Search
+427,2025-06-07,Referral
+428,2025-06-08,Organic
+429,2025-06-09,Paid Search
+430,2025-06-10,Referral
+431,2025-06-01,Organic
+432,2025-06-02,Paid Search
+433,2025-06-03,Referral
+434,2025-06-04,Organic
+435,2025-06-05,Paid Search
+436,2025-06-06,Referral
+437,2025-06-07,Organic
+438,2025-06-08,Paid Search
+439,2025-06-09,Referral
+440,2025-06-10,Organic
+441,2025-06-01,Paid Search
+442,2025-06-02,Referral
+443,2025-06-03,Organic
+444,2025-06-04,Paid Search
+445,2025-06-05,Referral
+446,2025-06-06,Organic
+447,2025-06-07,Paid Search
+448,2025-06-08,Referral
+449,2025-06-09,Organic
+450,2025-06-10,Paid Search
+451,2025-06-01,Referral
+452,2025-06-02,Organic
+453,2025-06-03,Paid Search
+454,2025-06-04,Referral
+455,2025-06-05,Organic
+456,2025-06-06,Paid Search
+457,2025-06-07,Referral
+458,2025-06-08,Organic
+459,2025-06-09,Paid Search
+460,2025-06-10,Referral
+461,2025-06-01,Organic
+462,2025-06-02,Paid Search
+463,2025-06-03,Referral
+464,2025-06-04,Organic
+465,2025-06-05,Paid Search
+466,2025-06-06,Referral
+467,2025-06-07,Organic
+468,2025-06-08,Paid Search
+469,2025-06-09,Referral
+470,2025-06-10,Organic
+471,2025-06-01,Paid Search
+472,2025-06-02,Referral
+473,2025-06-03,Organic
+474,2025-06-04,Paid Search
+475,2025-06-05,Referral
+476,2025-06-06,Organic
+477,2025-06-07,Paid Search
+478,2025-06-08,Referral
+479,2025-06-09,Organic
+480,2025-06-10,Paid Search
+481,2025-07-01,Organic
+482,2025-07-02,Paid Search
+483,2025-07-03,Referral
+484,2025-07-04,Organic
+485,2025-07-05,Paid Search
+486,2025-07-06,Referral
+487,2025-07-07,Organic
+488,2025-07-08,Paid Search
+489,2025-07-09,Referral
+490,2025-07-10,Organic
+491,2025-07-01,Paid Search
+492,2025-07-02,Referral
+493,2025-07-03,Organic
+494,2025-07-04,Paid Search
+495,2025-07-05,Referral
+496,2025-07-06,Organic
+497,2025-07-07,Paid Search
+498,2025-07-08,Referral
+499,2025-07-09,Organic
+500,2025-07-10,Paid Search
+501,2025-07-01,Referral
+502,2025-07-02,Organic
+503,2025-07-03,Paid Search
+504,2025-07-04,Referral
+505,2025-07-05,Organic
+506,2025-07-06,Paid Search
+507,2025-07-07,Referral
+508,2025-07-08,Organic
+509,2025-07-09,Paid Search
+510,2025-07-10,Referral
+511,2025-07-01,Organic
+512,2025-07-02,Paid Search
+513,2025-07-03,Referral
+514,2025-07-04,Organic
+515,2025-07-05,Paid Search
+516,2025-07-06,Referral
+517,2025-07-07,Organic
+518,2025-07-08,Paid Search
+519,2025-07-09,Referral
+520,2025-07-10,Organic
+521,2025-07-01,Paid Search
+522,2025-07-02,Referral
+523,2025-07-03,Organic
+524,2025-07-04,Paid Search
+525,2025-07-05,Referral
+526,2025-07-06,Organic
+527,2025-07-07,Paid Search
+528,2025-07-08,Referral
+529,2025-07-09,Organic
+530,2025-07-10,Paid Search
+531,2025-07-01,Referral
+532,2025-07-02,Organic
+533,2025-07-03,Paid Search
+534,2025-07-04,Referral
+535,2025-07-05,Organic
+536,2025-07-06,Paid Search
+537,2025-07-07,Referral
+538,2025-07-08,Organic
+539,2025-07-09,Paid Search
+540,2025-07-10,Referral
+541,2025-07-01,Organic
+542,2025-07-02,Paid Search
+543,2025-07-03,Referral
+544,2025-07-04,Organic
+545,2025-07-05,Paid Search
+546,2025-07-06,Referral
+547,2025-07-07,Organic
+548,2025-07-08,Paid Search
+549,2025-07-09,Referral
+550,2025-07-10,Organic
+551,2025-07-01,Paid Search
+552,2025-07-02,Referral
+553,2025-07-03,Organic
+554,2025-07-04,Paid Search
+555,2025-07-05,Referral
+556,2025-07-06,Organic
+557,2025-07-07,Paid Search
+558,2025-07-08,Referral
+559,2025-07-09,Organic
+560,2025-07-10,Paid Search
+561,2025-08-01,Organic
+562,2025-08-02,Paid Search
+563,2025-08-03,Referral
+564,2025-08-04,Organic
+565,2025-08-05,Paid Search
+566,2025-08-06,Referral
+567,2025-08-07,Organic
+568,2025-08-08,Paid Search
+569,2025-08-09,Referral
+570,2025-08-10,Organic
+571,2025-08-01,Paid Search
+572,2025-08-02,Referral
+573,2025-08-03,Organic
+574,2025-08-04,Paid Search
+575,2025-08-05,Referral
+576,2025-08-06,Organic
+577,2025-08-07,Paid Search
+578,2025-08-08,Referral
+579,2025-08-09,Organic
+580,2025-08-10,Paid Search
+581,2025-08-01,Referral
+582,2025-08-02,Organic
+583,2025-08-03,Paid Search
+584,2025-08-04,Referral
+585,2025-08-05,Organic
+586,2025-08-06,Paid Search
+587,2025-08-07,Referral
+588,2025-08-08,Organic
+589,2025-08-09,Paid Search
+590,2025-08-10,Referral
+591,2025-08-01,Organic
+592,2025-08-02,Paid Search
+593,2025-08-03,Referral
+594,2025-08-04,Organic
+595,2025-08-05,Paid Search
+596,2025-08-06,Referral
+597,2025-08-07,Organic
+598,2025-08-08,Paid Search
+599,2025-08-09,Referral
+600,2025-08-10,Organic
+601,2025-08-01,Paid Search
+602,2025-08-02,Referral
+603,2025-08-03,Organic
+604,2025-08-04,Paid Search
+605,2025-08-05,Referral
+606,2025-08-06,Organic
+607,2025-08-07,Paid Search
+608,2025-08-08,Referral
+609,2025-08-09,Organic
+610,2025-08-10,Paid Search
+611,2025-08-01,Referral
+612,2025-08-02,Organic
+613,2025-08-03,Paid Search
+614,2025-08-04,Referral
+615,2025-08-05,Organic
+616,2025-08-06,Paid Search
+617,2025-08-07,Referral
+618,2025-08-08,Organic
+619,2025-08-09,Paid Search
+620,2025-08-10,Referral
+621,2025-08-01,Organic
+622,2025-08-02,Paid Search
+623,2025-08-03,Referral
+624,2025-08-04,Organic
+625,2025-08-05,Paid Search
+626,2025-08-06,Referral
+627,2025-08-07,Organic
+628,2025-08-08,Paid Search
+629,2025-08-09,Referral
+630,2025-08-10,Organic
+631,2025-08-01,Paid Search
+632,2025-08-02,Referral
+633,2025-08-03,Organic
+634,2025-08-04,Paid Search
+635,2025-08-05,Referral
+636,2025-08-06,Organic
+637,2025-08-07,Paid Search
+638,2025-08-08,Referral
+639,2025-08-09,Organic
+640,2025-08-10,Paid Search
