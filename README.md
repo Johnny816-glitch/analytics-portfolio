@@ -1,6 +1,6 @@
 # Johnny Ray Westwood | Analytics portfolio
 
-[Open the live portfolio](https://johnny816-glitch.github.io/analytics-portfolio/). Three interactive case studies for junior Data Analyst and BI Analyst roles. [Open the dashboard](index.html) from the extracted folder in any modern browser. It works offline. The portfolio also includes [one Power BI Desktop project](power-bi/Analytics_Portfolio.pbip) with three report pages, source CSVs, SQLite queries, and test code.
+[Open the live portfolio](https://johnny816-glitch.github.io/analytics-portfolio/). Three interactive case studies for junior Data Analyst and BI Analyst roles. [Open the dashboard](index.html) from the extracted folder in any modern browser. It works offline. The portfolio also includes [native Power BI report](power-bi/Analytics_Portfolio.pbix) and [editable Power BI project](power-bi/Analytics_Portfolio.pbip) with three report pages, source CSVs, SQLite queries, and test code.
 
 ## Sales performance and revenue drivers
 
